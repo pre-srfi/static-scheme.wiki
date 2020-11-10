@@ -4,4 +4,4 @@
 
 # Dependent types
 
-Wikipedia has a handy [table of dependent typed languages](https://en.wikipedia.org/wiki/Dependent_type#Comparison_of_languages_with_dependent_types). Currently 16 of them.
+* Wikipedia has a handy [table of dependent typed languages](https://en.wikipedia.org/wiki/Dependent_type#Comparison_of_languages_with_dependent_types). Currently 16 of them.
